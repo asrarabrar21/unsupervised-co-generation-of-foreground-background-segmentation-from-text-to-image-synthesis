@@ -1,0 +1,12 @@
+torch
+torchvision
+numpy
+matplotlib
+nltk
+Pillow
+scikit-image
+imageio
+tqdm
+tensorboard
+torch-ema
+scipy
